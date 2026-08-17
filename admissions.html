@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Stackly Education</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- =========================================================
+     AOS ANIMATION CSS
+========================================================= -->
+<link
+    href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+    rel="stylesheet"
+>
+</head>
+
+<body>
+
+
+    <!-- =========================================================
+         HEADER
+    ========================================================= -->
+
+    <header class="main-header" id="header">
+
+        <div class="header-container">
+
+            <!-- LOGO -->
+            <!-- LOGO -->
+<a href="index.html" class="logo">
+    <img
+        src="Stackly-logo.webp"
+        alt="Stackly Education"
+        class="logo-img"
+    >
+</a>
+
+
+            <!-- DESKTOP NAV -->
+            <nav class="desktop-nav">
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="academics.html">Academics</a>
+
+                <a href="admissions.html">Admissions</a>
+
+                <a href="facilities.html">Facilities</a>
+
+                <a href="events.html">Events</a>
+
+                <a href="contact.html">Contact</a>
+
+                <a href="services.html">Services</a>
+
+            </nav>
+
+
+            <!-- DESKTOP APPLY BUTTON -->
+            <a href="login.html"><button class="apply-btn">
+                Login
+            </button></a>
+
+
+            <!-- HAMBURGER -->
+            <button
+                class="hamburger"
+                id="openMenu"
+                aria-label="Open Menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================================================
+         MOBILE OVERLAY
+    ========================================================= -->
+
+    <div
+        class="menu-overlay"
+        id="menuOverlay"
+    ></div>
+
+
+
+    <!-- =========================================================
+         MOBILE MENU
+    ========================================================= -->
+
+    <aside
+        class="mobile-menu"
+        id="mobileMenu"
+    >
+
+        <!-- MOBILE MENU HEADER -->
+
+        <div class="mobile-menu-top">
+
+            <!-- MOBILE LOGO -->
+<a href="index.html" class="mobile-logo">
+    <img
+        src="Stackly-logo.webp"
+        alt="Stackly Education"
+        class="mobile-logo-img"
+    >
+</a>
+
+            <!-- EXIT / CLOSE -->
+            <button
+                class="close-menu"
+                id="closeMenu"
+                aria-label="Close Menu"
+            >
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+
+        <!-- MOBILE LINKS -->
+
+        <nav class="mobile-nav">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="academics.html">Academics</a>
+
+            <a href="admissions.html">Admissions</a>
+
+            <a href="facilities.html">Facilities</a>
+
+            <a href="events.html">Events</a>
+
+            <a href="contact.html">Contact</a>
+
+            <a href="services.html">Services</a>
+
+        </nav>
+
+
+        <a href="login.html"><button class="mobile-apply">
+            Login
+        </button></a>
+
+    </aside>
+
+<!-- =========================================================
+     ADMISSIONS HERO SECTION
+========================================================= -->
+
+<section class="admission-hero-section">
+
+    <div class="admission-hero-container">
+
+        <!-- LEFT CONTENT -->
+        <div class="admission-hero-content">
+
+            <!-- ADMISSION BADGE -->
+            <div class="admission-hero-badge"
+                 data-aos="fade-down"
+                 data-aos-duration="800">
+
+                <span>ADMISSIONS OPEN FOR ACADEMIC YEAR 2026–27</span>
+
+            </div>
+
+
+            <!-- HEADING -->
+            <h1 data-aos="fade-right"
+                data-aos-delay="150"
+                data-aos-duration="1000">
+
+                Begin Your Journey With Us
+
+            </h1>
+
+
+            <!-- DESCRIPTION -->
+            <p data-aos="fade-up"
+               data-aos-delay="300"
+               data-aos-duration="900">
+
+                Give your child an inspiring environment designed to nurture curiosity, foster
+critical thinking, and build a foundation for lifelong success.
+
+            </p>
+
+
+            <!-- BUTTONS -->
+            <div class="admission-hero-buttons"
+                 data-aos="fade-up"
+                 data-aos-delay="450"
+                 data-aos-duration="900">
+
+                <a href="apply-now.html" class="admission-apply-btn">
+                    Apply Now
+                </a>
+
+                <a href="404.html" class="admission-visit-btn">
+                    Book a Campus Visit
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT IMAGE -->
+        <div class="admission-hero-image"
+             data-aos="zoom-in"
+             data-aos-delay="250"
+             data-aos-duration="1200">
+
+            <img
+                src="admission.webp"
+                alt="Students learning in classroom"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     TESTIMONIAL SECTION
+========================================================= -->
+
+<section class="community-voices-section">
+
+    <div class="community-voices-container">
+
+        <!-- HEADING -->
+        <div class="community-voices-heading"
+             data-aos="fade-down"
+             data-aos-duration="1000">
+
+            <h2>What Our Community Says</h2>
+
+        </div>
+
+
+        <!-- TESTIMONIAL GRID -->
+        <div class="community-voices-grid">
+
+            <!-- CARD 1 -->
+            <div class="community-voice-card"
+                 data-aos="fade-right"
+                 data-aos-delay="100"
+                 data-aos-duration="1000">
+
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-right"></i>
+                </div>
+
+                <p class="community-voice-text">
+                    "St. Andrews has completely transformed my learning
+                    experience. The teachers genuinely care about our
+                    success, and the environment encourages us to explore
+                    our passions."
+                </p>
+
+                <div class="community-voice-user">
+
+                    <img src="Student Portrait.webp" alt="Student">
+
+                    <div>
+                        <h4>Maya Jenkins</h4>
+                        <span>Grade 10 Student</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 2 -->
+            <div class="community-voice-card"
+                 data-aos="fade-left"
+                 data-aos-delay="250"
+                 data-aos-duration="1000">
+
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-right"></i>
+                </div>
+
+                <p class="community-voice-text">
+                    "Choosing this academy was the best decision for our son.
+                    The balance between rigorous academics and personal
+                    development is outstanding. We've seen him grow into
+                    a confident young man."
+                </p>
+
+                <div class="community-voice-user">
+
+                    <img src="Robert Chen.webp" alt="Parent">
+
+                    <div>
+                        <h4>Robert Chen</h4>
+                        <span>Parent, Middle School</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     TUITION & FINANCIAL AID
+========================================================= -->
+
+<section class="tuition-aid-section">
+
+    <div class="tuition-aid-container">
+
+        <!-- HEADING -->
+        <div class="tuition-aid-heading"
+             data-aos="fade-down"
+             data-aos-duration="1000">
+
+            <h2>Tuition &amp; Financial Aid</h2>
+
+        </div>
+
+
+        <!-- MAIN CONTENT -->
+        <div class="tuition-aid-layout">
+
+            <!-- TUITION TABLE -->
+            <div class="tuition-table-wrapper"
+                 data-aos="fade-right"
+                 data-aos-delay="150"
+                 data-aos-duration="1000">
+
+                <table class="tuition-table">
+
+                    <thead>
+                        <tr>
+                            <th>Grade Level</th>
+                            <th>Annual Tuition</th>
+                            <th>Additional Fees</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Pre-Primary</td>
+                            <td>$15,000</td>
+                            <td>$500 (Materials)</td>
+                        </tr>
+
+                        <tr>
+                            <td>Primary (Grades 1-5)</td>
+                            <td>$18,500</td>
+                            <td>$750 (Technology &amp; Activities)</td>
+                        </tr>
+
+                        <tr>
+                            <td>Middle School (Grades 6-8)</td>
+                            <td>$22,000</td>
+                            <td>$1,000 (Technology, Labs, Trips)</td>
+                        </tr>
+
+                        <tr>
+                            <td>High School (Grades 9-12)</td>
+                            <td>$26,500</td>
+                            <td>$1,200 (Comprehensive Fee)</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- FINANCIAL AID CARD -->
+            <div class="financial-aid-card"
+                 data-aos="fade-left"
+                 data-aos-delay="300"
+                 data-aos-duration="1000">
+
+                <div class="financial-aid-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <h3>
+                    Scholarships &amp; Financial Aid
+                </h3>
+
+                <p>
+                    We believe in exceptional education should be
+                    accessible to exceptional students, regardless of
+                    financial background. We offer need-based financial
+                    aid and merit scholarships to ensure a diverse and
+                    talented student body.
+                </p>
+
+                <a href="404.html" class="financial-aid-btn">
+                    Learn More About Aid
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     OUR GRADUATES SECTION
+========================================================= -->
+
+<section class="graduate-destination-section">
+
+    <div class="graduate-destination-container">
+
+        <!-- HEADING -->
+        <div class="graduate-destination-heading"
+             data-aos="fade-down"
+             data-aos-duration="1000">
+
+            <h2>Where Our Graduates Go</h2>
+
+            <p>
+                Stackly Academy prepares students for the world's
+                most prestigious institutions.
+            </p>
+
+        </div>
+
+
+        <!-- CONTENT -->
+        <div class="graduate-destination-content">
+
+            <!-- UNIVERSITY IMAGE -->
+            <div class="graduate-destination-image"
+                 data-aos="fade-right"
+                 data-aos-delay="200"
+                 data-aos-duration="1000">
+
+                <img src="University Logos Montage.webp"
+                     alt="Universities where our graduates go">
+
+            </div>
+
+
+            <!-- DESCRIPTION -->
+            <div class="graduate-destination-text"
+                 data-aos="fade-left"
+                 data-aos-delay="400"
+                 data-aos-duration="1000">
+
+                <p>
+                    Our alumni have secured placements at Ivy League
+                    universities, Russell Group institutions, and
+                    top-tier global research centers.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     STUDENT COMMUNITY SECTION
+========================================================= -->
+
+<section class="student-community-section">
+
+    <div class="student-community-container">
+
+        <!-- SECTION HEADING -->
+        <div
+            class="student-community-heading"
+            data-aos="fade-up"
+            data-aos-duration="900"
+        >
+            <h2>Life at St. Andrews</h2>
+
+            <p>
+                A glimpse into the daily experiences of our vibrant student community.
+            </p>
+        </div>
+
+
+        <!-- COMMUNITY GRID -->
+        <div class="student-community-grid">
+
+            <!-- MAIN IMAGE -->
+            <div
+                class="student-community-main-image"
+                data-aos="fade-right"
+                data-aos-duration="1100"
+            >
+                <img
+                    src="ModernLibraryandLab.webp"
+                    alt="Students learning and collaborating"
+                >
+            </div>
+
+
+            <!-- RIGHT CARDS -->
+            <div class="student-community-cards">
+
+                <!-- CARD 1 -->
+                <div
+                    class="student-community-card"
+                    data-aos="fade-left"
+                    data-aos-duration="800"
+                    data-aos-delay="100"
+                >
+                    <div class="student-community-icon">
+
+                        <svg
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="8.5"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                            />
+
+                            <circle
+                                cx="9"
+                                cy="10"
+                                r="1.2"
+                                fill="currentColor"
+                            />
+
+                            <circle
+                                cx="15"
+                                cy="10"
+                                r="1.2"
+                                fill="currentColor"
+                            />
+
+                            <path
+                                d="M8.5 14C9.5 15.2 10.7 15.8 12 15.8C13.3 15.8 14.5 15.2 15.5 14"
+                                stroke="currentColor"
+                                stroke-width="1.6"
+                                stroke-linecap="round"
+                            />
+                        </svg>
+
+                    </div>
+                </div>
+
+
+                <!-- CARD 2 -->
+                <div
+                    class="student-community-card"
+                    data-aos="fade-left"
+                    data-aos-duration="800"
+                    data-aos-delay="250"
+                >
+                    <div class="student-community-icon">
+
+                        <svg
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="8.5"
+                                stroke="currentColor"
+                                stroke-width="1.7"
+                            />
+
+                            <circle
+                                cx="12"
+                                cy="7"
+                                r="2"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                            />
+
+                            <circle
+                                cx="7.8"
+                                cy="14.5"
+                                r="2"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                            />
+
+                            <circle
+                                cx="16.2"
+                                cy="14.5"
+                                r="2"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                            />
+
+                            <path
+                                d="M10.5 8.7L8.8 12.5"
+                                stroke="currentColor"
+                                stroke-width="1.4"
+                                stroke-linecap="round"
+                            />
+
+                            <path
+                                d="M13.5 8.7L15.2 12.5"
+                                stroke="currentColor"
+                                stroke-width="1.4"
+                                stroke-linecap="round"
+                            />
+
+                        </svg>
+
+                    </div>
+                </div>
+
+
+                <!-- CARD 3 -->
+                <div
+                    class="student-community-card"
+                    data-aos="fade-left"
+                    data-aos-duration="800"
+                    data-aos-delay="400"
+                >
+                    <div class="student-community-icon">
+
+                        <svg
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <path
+                                d="M5.5 15.5C4.7 14.3 4.3 12.9 4.3 11.5C4.3 7.5 7.7 4.5 12 4.5C16.3 4.5 19.7 7.5 19.7 11.5C19.7 15.5 16.3 18.5 12 18.5H9.5L6 20L6.7 17.2C6.2 16.7 5.8 16.1 5.5 15.5Z"
+                                stroke="currentColor"
+                                stroke-width="1.7"
+                                stroke-linejoin="round"
+                            />
+
+                            <circle
+                                cx="8.5"
+                                cy="11"
+                                r="1.1"
+                                fill="currentColor"
+                            />
+
+                            <circle
+                                cx="12"
+                                cy="11"
+                                r="1.1"
+                                fill="currentColor"
+                            />
+
+                            <circle
+                                cx="15.5"
+                                cy="11"
+                                r="1.1"
+                                fill="currentColor"
+                            />
+
+                        </svg>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     TRANSPORTATION SECTION
+========================================================= -->
+
+<section class="transport-section">
+
+    <div class="transport-container">
+
+        <!-- =================================================
+             LEFT CONTENT
+        ================================================== -->
+
+        <div
+            class="transport-content"
+            data-aos="fade-right"
+            data-aos-duration="1000"
+            data-aos-once="true"
+        >
+
+            <h2>
+                Safe &amp; Reliable Transportation
+            </h2>
+
+            <p class="transport-description">
+                Extensive bus routes covering the entire metropolitan area.
+            </p>
+
+
+            <!-- =============================================
+                 TRANSPORT FEATURES
+            ============================================== -->
+
+            <ul class="transport-features">
+
+                <li
+                    data-aos="fade-right"
+                    data-aos-delay="100"
+                    data-aos-duration="800"
+                    data-aos-once="true"
+                >
+                    <span class="transport-check">
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true"
+                        >
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="9"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                            />
+                            <path
+                                d="M8.5 12.2L10.8 14.5L15.5 9.7"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            />
+                        </svg>
+                    </span>
+
+                    <span>GPS Tracking</span>
+                </li>
+
+
+                <li
+                    data-aos="fade-right"
+                    data-aos-delay="200"
+                    data-aos-duration="800"
+                    data-aos-once="true"
+                >
+                    <span class="transport-check">
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true"
+                        >
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="9"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                            />
+                            <path
+                                d="M8.5 12.2L10.8 14.5L15.5 9.7"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            />
+                        </svg>
+                    </span>
+
+                    <span>Trained Staff</span>
+                </li>
+
+
+                <li
+                    data-aos="fade-right"
+                    data-aos-delay="300"
+                    data-aos-duration="800"
+                    data-aos-once="true"
+                >
+                    <span class="transport-check">
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true"
+                        >
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="9"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                            />
+                            <path
+                                d="M8.5 12.2L10.8 14.5L15.5 9.7"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            />
+                        </svg>
+                    </span>
+
+                    <span>Multiple Routes</span>
+                </li>
+
+
+                <li
+                    data-aos="fade-right"
+                    data-aos-delay="400"
+                    data-aos-duration="800"
+                    data-aos-once="true"
+                >
+                    <span class="transport-check">
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true"
+                        >
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="9"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                            />
+                            <path
+                                d="M8.5 12.2L10.8 14.5L15.5 9.7"
+                                stroke="currentColor"
+                                stroke-width="1.8"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            />
+                        </svg>
+                    </span>
+
+                    <span>Safety First</span>
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- =================================================
+             RIGHT IMAGE
+        ================================================== -->
+
+        <div
+            class="transport-image"
+            data-aos="fade-left"
+            data-aos-duration="1000"
+            data-aos-delay="150"
+            data-aos-once="true"
+        >
+
+            <img
+                src="School Bus.webp"
+                alt="School transportation bus"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     ADMISSIONS TEAM SECTION
+========================================================= -->
+
+<section class="admissions-team-section">
+
+    <div class="admissions-team-container">
+
+        <!-- =================================================
+             SECTION HEADING
+        ================================================== -->
+
+        <div
+            class="admissions-team-heading"
+            data-aos="fade-up"
+            data-aos-duration="900"
+            data-aos-easing="ease-out-cubic"
+            data-aos-once="true"
+        >
+
+            <h2>
+                Meet the Admissions Team
+            </h2>
+
+            <span class="admissions-heading-line"></span>
+
+            <p>
+                Our dedicated team is here to guide you through every step of the admissions process.<br>
+                We look forward to getting to know your family.
+            </p>
+
+            <span class="admissions-heading-line admissions-heading-line-bottom"></span>
+
+        </div>
+
+
+        <!-- =================================================
+             TEAM GRID
+        ================================================== -->
+
+        <div class="admissions-team-grid">
+
+
+            <!-- =================================================
+                 CARD 1
+            ================================================== -->
+
+            <article
+                class="admissions-team-card"
+                data-aos="fade-up"
+                data-aos-duration="900"
+                data-aos-delay="100"
+                data-aos-easing="ease-out-cubic"
+                data-aos-once="true"
+            >
+
+                <!-- IMAGE -->
+
+                <div class="admissions-team-image">
+
+                    <img
+                        src="Head of Admissions.webp"
+                        alt="Sarah Patel - Head of Admissions"
+                    >
+
+                </div>
+
+
+                <!-- CONTENT -->
+
+                <div class="admissions-team-content">
+
+                    <h3>
+                        Sarah Patel
+                    </h3>
+
+                    <span class="admissions-team-role">
+                        Head of Admissions
+                    </span>
+
+                    <p>
+                        Sarah has over 15 years of experience in
+                        independent school admissions and is
+                        passionate about finding the right fit for
+                        every student.
+                    </p>
+
+
+                    <!-- CONTACT -->
+
+                    <a
+                        href="mailto:sarah@school.edu"
+                        class="admissions-contact-btn"
+                    >
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true"
+                        >
+                            <rect
+                                x="4"
+                                y="6"
+                                width="16"
+                                height="12"
+                                rx="2"
+                                stroke="currentColor"
+                                stroke-width="1.6"
+                            />
+
+                            <path
+                                d="M5 7.5L12 13L19 7.5"
+                                stroke="currentColor"
+                                stroke-width="1.6"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            />
+                        </svg>
+
+                        <span>
+                            Contact Sarah
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 CARD 2
+            ================================================== -->
+
+            <article
+                class="admissions-team-card"
+                data-aos="fade-up"
+                data-aos-duration="900"
+                data-aos-delay="250"
+                data-aos-easing="ease-out-cubic"
+                data-aos-once="true"
+            >
+
+                <!-- IMAGE -->
+
+                <div class="admissions-team-image">
+
+                    <img
+                        src="David Reynolds.webp"
+                        alt="David Reynolds - Director of Middle School Admissions"
+                    >
+
+                </div>
+
+
+                <!-- CONTENT -->
+
+                <div class="admissions-team-content">
+
+                    <h3>
+                        David Reynolds
+                    </h3>
+
+                    <span class="admissions-team-role">
+                        Director of Middle School Admissions
+                    </span>
+
+                    <p>
+                        David focuses on guiding families through the 
+                        crucial middle school transition years with care, 
+                        expertise, and personal support, helping students succeed academically.
+                    </p>
+
+
+                    <!-- CONTACT -->
+
+                    <a
+                        href="mailto:david@school.edu"
+                        class="admissions-contact-btn"
+                    >
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true"
+                        >
+                            <rect
+                                x="4"
+                                y="6"
+                                width="16"
+                                height="12"
+                                rx="2"
+                                stroke="currentColor"
+                                stroke-width="1.6"
+                            />
+
+                            <path
+                                d="M5 7.5L12 13L19 7.5"
+                                stroke="currentColor"
+                                stroke-width="1.6"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            />
+                        </svg>
+
+                        <span>
+                            Contact David
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 CARD 3
+            ================================================== -->
+
+            <article
+                class="admissions-team-card"
+                data-aos="fade-up"
+                data-aos-duration="900"
+                data-aos-delay="400"
+                data-aos-easing="ease-out-cubic"
+                data-aos-once="true"
+            >
+
+                <!-- IMAGE -->
+
+                <div class="admissions-team-image">
+
+                    <img
+                        src="Elena Rodriguez.webp"
+                        alt="Elena Rodriguez - Admissions Coordinator"
+                    >
+
+                </div>
+
+
+                <!-- CONTENT -->
+
+                <div class="admissions-team-content">
+
+                    <h3>
+                        Elena Rodriguez
+                    </h3>
+
+                    <span class="admissions-team-role">
+                        Admissions Coordinator
+                    </span>
+
+                    <p>
+                        Elena manages campus tours and applicant events, 
+                        ensuring every family feels warmly welcomed 
+                        and fully supported from their first visit.
+                    </p>
+
+
+                    <!-- CONTACT -->
+
+                    <a
+                        href="mailto:elena@school.edu"
+                        class="admissions-contact-btn"
+                    >
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true"
+                        >
+                            <rect
+                                x="4"
+                                y="6"
+                                width="16"
+                                height="12"
+                                rx="2"
+                                stroke="currentColor"
+                                stroke-width="1.6"
+                            />
+
+                            <path
+                                d="M5 7.5L12 13L19 7.5"
+                                stroke="currentColor"
+                                stroke-width="1.6"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            />
+                        </svg>
+
+                        <span>
+                            Contact Elena
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     FOOTER SECTION
+========================================================= -->
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <!-- =================================================
+             FOOTER MAIN CONTENT
+        ================================================== -->
+
+        <div class="footer-main">
+
+            <!-- =================================================
+                 BRAND / ABOUT
+            ================================================== -->
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    <img
+                        src="Stackly-logo.webp"
+                        alt="Stackly Education"
+                    >
+                </a>
+
+                <p class="footer-description">
+                    Empowering students to achieve academic excellence
+                    and personal growth through holistic and innovative
+                    learning environment.
+                </p>
+
+                <!-- SOCIAL ICONS -->
+
+                <div class="footer-social">
+
+                    <a href="404.html" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="404.html" aria-label="Twitter">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+
+                    <a href="404.html" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 QUICK LINKS
+            ================================================== -->
+
+            <div class="footer-column">
+
+                <h3 class="footer-title">
+                    QUICK LINKS
+                </h3>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="academics.html">Academics</a>
+                    </li>
+
+                    <li>
+                        <a href="admissions.html">Admissions</a>
+                    </li>
+
+                    <li>
+                        <a href="facilities.html">Facilities</a>
+                    </li>
+
+                    <li>
+                        <a href="events.html">Events</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- =================================================
+                 PROGRAMS
+            ================================================== -->
+
+            <div class="footer-column">
+
+                <h3 class="footer-title">
+                    PROGRAMS
+                </h3>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="404.html">
+                            Pre-Primary
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="404.html">
+                            Primary School
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="404.html">
+                            Middle School
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="404.html">
+                            High School
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- =================================================
+                 NEWSLETTER / CONTACT
+            ================================================== -->
+
+            <div class="footer-newsletter">
+
+                <h3 class="footer-title">
+                    NEWSLETTER
+                </h3>
+
+                <form
+                    class="newsletter-form"
+                    action="#"
+                    method="post"
+                >
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Your email address"
+                        aria-label="Your email address"
+                        required
+                    >
+
+                    <button type="submit">
+                        Subscribe
+                    </button>
+
+                </form>
+
+
+                <!-- CONTACT DETAILS -->
+
+                <div class="footer-contact">
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon">
+                            <i class="fas fa-location-dot"></i>
+                        </span>
+
+                        <p>
+                            123 Education Lane,<br>
+                            Knowledge City
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </span>
+
+                        <a href="tel:+15551234567">
+                            +1 (555) 123-4567
+                        </a>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </span>
+
+                        <a href="mailto:info@stacklyschool.edu">
+                            info@stacklyschool.edu
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             FOOTER BOTTOM
+        ================================================== -->
+
+        <div class="footer-bottom">
+
+            <p class="copyright">
+                © 2024 Stackly School Education.
+                All rights reserved.
+            </p>
+
+            <div class="footer-legal">
+
+                <a href="404.html">
+                    Privacy Policy
+                </a>
+
+                <a href="404.html">
+                    Terms of Service
+                </a>
+
+                <a href="404.html">
+                    Sitemap
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- =========================================================
+     AOS JAVASCRIPT
+========================================================= -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================= -->
+
+    <script src="index.js"></script>
+
+</body>
+</html>

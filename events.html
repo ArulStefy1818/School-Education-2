@@ -1,0 +1,2250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Stackly Education</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- =========================================================
+     AOS ANIMATION CSS
+========================================================= -->
+<link
+    href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+    rel="stylesheet"
+>
+</head>
+
+<body>
+
+
+    <!-- =========================================================
+         HEADER
+    ========================================================= -->
+
+    <header class="main-header" id="header">
+
+        <div class="header-container">
+
+            <!-- LOGO -->
+            <!-- LOGO -->
+<a href="index.html" class="logo">
+    <img
+        src="Stackly-logo.webp"
+        alt="Stackly Education"
+        class="logo-img"
+    >
+</a>
+
+
+            <!-- DESKTOP NAV -->
+            <nav class="desktop-nav">
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="academics.html">Academics</a>
+
+                <a href="admissions.html">Admissions</a>
+
+                <a href="facilities.html">Facilities</a>
+
+                <a href="events.html">Events</a>
+
+                <a href="contact.html">Contact</a>
+
+                <a href="services.html">Services</a>
+
+            </nav>
+
+
+            <!-- DESKTOP APPLY BUTTON -->
+            <a href="login.html"><button class="apply-btn">
+                Login
+            </button></a>
+
+
+            <!-- HAMBURGER -->
+            <button
+                class="hamburger"
+                id="openMenu"
+                aria-label="Open Menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================================================
+         MOBILE OVERLAY
+    ========================================================= -->
+
+    <div
+        class="menu-overlay"
+        id="menuOverlay"
+    ></div>
+
+
+
+    <!-- =========================================================
+         MOBILE MENU
+    ========================================================= -->
+
+    <aside
+        class="mobile-menu"
+        id="mobileMenu"
+    >
+
+        <!-- MOBILE MENU HEADER -->
+
+        <div class="mobile-menu-top">
+
+            <!-- MOBILE LOGO -->
+<a href="index.html" class="mobile-logo">
+    <img
+        src="Stackly-logo.webp"
+        alt="Stackly Education"
+        class="mobile-logo-img"
+    >
+</a>
+
+            <!-- EXIT / CLOSE -->
+            <button
+                class="close-menu"
+                id="closeMenu"
+                aria-label="Close Menu"
+            >
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+
+        <!-- MOBILE LINKS -->
+
+        <nav class="mobile-nav">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="academics.html">Academics</a>
+
+            <a href="admissions.html">Admissions</a>
+
+            <a href="facilities.html">Facilities</a>
+
+            <a href="events.html">Events</a>
+
+            <a href="contact.html">Contact</a>
+
+            <a href="services.html">Services</a>
+
+        </nav>
+
+
+        <a href="login.html"><button class="mobile-apply">
+            Login
+        </button></a>
+
+    </aside>
+
+<!-- =========================================================
+     EVENTS PAGE HERO / HEADING
+========================================================= -->
+
+<section class="events-page-hero">
+
+    <div class="events-page-hero-container">
+
+        <!-- =================================================
+             LEFT CONTENT
+        ================================================== -->
+
+        <div class="events-page-content"
+             data-aos="fade-right"
+             data-aos-duration="1000">
+
+            <h1 data-aos="fade-up"
+                data-aos-duration="900"
+                data-aos-delay="100">
+                Events
+            </h1>
+
+            <h2 data-aos="fade-up"
+                data-aos-duration="900"
+                data-aos-delay="200">
+                Learning Beyond Classrooms
+            </h2>
+
+            <p data-aos="fade-up"
+               data-aos-duration="900"
+               data-aos-delay="300">
+                Our events and activities inspire students to explore
+                their passions, build confidence, develop leadership
+                skills and celebrate achievements together.
+            </p>
+
+            <!-- BUTTONS -->
+
+            <div class="events-page-buttons"
+                 data-aos="fade-up"
+                 data-aos-duration="900"
+                 data-aos-delay="400">
+
+                <a href="404.html" class="events-primary-btn">
+                    <i class="fas fa-calendar-days"></i>
+                    View Upcoming Events
+                </a>
+
+                <a href="404.html" class="events-secondary-btn">
+                    <i class="fas fa-images"></i>
+                    Event Gallery
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             RIGHT IMAGE
+        ================================================== -->
+
+        <div class="events-page-image"
+             data-aos="fade-left"
+             data-aos-duration="1100"
+             data-aos-delay="200">
+
+            <img
+                src="events-hero.webp"
+                alt="Students participating in school events"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     UPCOMING EVENTS SECTION
+     Unique class names used for this section
+========================================================= -->
+
+<section class="upcoming-events-section" id="upcoming-events">
+
+    <div class="upcoming-events-container">
+
+        <!-- =================================================
+             SECTION HEADING
+        ================================================== -->
+
+        <div class="upcoming-events-heading"
+             data-aos="fade-up"
+             data-aos-duration="900">
+
+            <div class="upcoming-events-title-row">
+
+                <span class="upcoming-events-line"></span>
+
+                <span class="upcoming-events-dot">•</span>
+
+                <h2>Upcoming Events</h2>
+
+                <span class="upcoming-events-dot">•</span>
+
+                <span class="upcoming-events-line"></span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             EVENTS GRID
+        ================================================== -->
+
+        <div class="upcoming-events-grid">
+
+
+            <!-- =================================================
+                 EVENT 01
+            ================================================== -->
+
+            <article class="upcoming-event-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="100">
+
+                <div class="upcoming-event-image">
+
+                    <img
+                        src="Art Competition.webp"
+                        alt="Inter-School Art Competition"
+                    >
+
+                    <!-- Date Badge -->
+
+                    <div class="upcoming-event-date">
+
+                        <span class="upcoming-event-month">
+                            JUN
+                        </span>
+
+                        <strong>
+                            10
+                        </strong>
+
+                        <span class="upcoming-event-year">
+                            2025
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="upcoming-event-content">
+
+                    <h3>
+                        Inter-School Art Competition
+                    </h3>
+
+
+                    <div class="upcoming-event-meta">
+
+                        <span>
+                            <i class="far fa-clock"></i>
+                            10:00 AM - 01:00 PM
+                        </span>
+
+                        <span>
+                            <i class="fas fa-location-dot"></i>
+                            School Campus
+                        </span>
+
+                    </div>
+
+
+                    <a href="404.html"
+                       class="upcoming-event-btn">
+
+                        View Details
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 EVENT 02
+            ================================================== -->
+
+            <article class="upcoming-event-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="200">
+
+                <div class="upcoming-event-image">
+
+                    <img
+                        src="Guest Lecture.webp"
+                        alt="Guest Lecture Series"
+                    >
+
+                    <div class="upcoming-event-date">
+
+                        <span class="upcoming-event-month">
+                            JUN
+                        </span>
+
+                        <strong>
+                            21
+                        </strong>
+
+                        <span class="upcoming-event-year">
+                            2025
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="upcoming-event-content">
+
+                    <h3>
+                        Guest Lecture Speaker Series
+                    </h3>
+
+
+                    <div class="upcoming-event-meta">
+
+                        <span>
+                            <i class="far fa-clock"></i>
+                            11:00 AM - 12:30 PM
+                        </span>
+
+                        <span>
+                            <i class="fas fa-location-dot"></i>
+                            Auditorium
+                        </span>
+
+                    </div>
+
+
+                    <a href="404.html"
+                       class="upcoming-event-btn">
+
+                        View Details
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 EVENT 03
+            ================================================== -->
+
+            <article class="upcoming-event-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="300">
+
+                <div class="upcoming-event-image">
+
+                    <img
+                        src="Quiz Competition.webp"
+                        alt="Inter-House Quiz Competition"
+                    >
+
+                    <div class="upcoming-event-date">
+
+                        <span class="upcoming-event-month">
+                            JUL
+                        </span>
+
+                        <strong>
+                            05
+                        </strong>
+
+                        <span class="upcoming-event-year">
+                            2025
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="upcoming-event-content">
+
+                    <h3>
+                        Inter-House Quiz Competition
+                    </h3>
+
+
+                    <div class="upcoming-event-meta">
+
+                        <span>
+                            <i class="far fa-clock"></i>
+                            09:30 AM - 12:00 PM
+                        </span>
+
+                        <span>
+                            <i class="fas fa-location-dot"></i>
+                            Activity Hall
+                        </span>
+
+                    </div>
+
+
+                    <a href="404.html"
+                       class="upcoming-event-btn">
+
+                        View Details
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 EVENT 04
+            ================================================== -->
+
+            <article class="upcoming-event-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="400">
+
+                <div class="upcoming-event-image">
+
+                    <img
+                        src="Public Speaking.webp"
+                        alt="Public Speaking Contest"
+                    >
+
+                    <div class="upcoming-event-date">
+
+                        <span class="upcoming-event-month">
+                            JUL
+                        </span>
+
+                        <strong>
+                            15
+                        </strong>
+
+                        <span class="upcoming-event-year">
+                            2025
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="upcoming-event-content">
+
+                    <h3>
+                        Public Speaking Competition Contest
+                    </h3>
+
+
+                    <div class="upcoming-event-meta">
+
+                        <span>
+                            <i class="far fa-clock"></i>
+                            10:00 AM - 01:00 PM
+                        </span>
+
+                        <span>
+                            <i class="fas fa-location-dot"></i>
+                            Seminar Hall
+                        </span>
+
+                    </div>
+
+
+                    <a href="404.html"
+                       class="upcoming-event-btn">
+
+                        View Details
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 EVENT 05
+            ================================================== -->
+
+            <article class="upcoming-event-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="500">
+
+                <div class="upcoming-event-image">
+
+                    <img
+                        src="Sports Competition.webp"
+                        alt="Annual Sports Meet"
+                    >
+
+                    <div class="upcoming-event-date">
+
+                        <span class="upcoming-event-month">
+                            AUG
+                        </span>
+
+                        <strong>
+                            12
+                        </strong>
+
+                        <span class="upcoming-event-year">
+                            2025
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="upcoming-event-content">
+
+                    <h3>
+                        Annual Inter-School Sports Meet
+                    </h3>
+
+
+                    <div class="upcoming-event-meta">
+
+                        <span>
+                            <i class="far fa-clock"></i>
+                            08:30 AM - 04:00 PM
+                        </span>
+
+                        <span>
+                            <i class="fas fa-location-dot"></i>
+                            Sports Ground
+                        </span>
+
+                    </div>
+
+
+                    <a href="404.html"
+                       class="upcoming-event-btn">
+
+                        View Details
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+
+        <!-- =================================================
+             FULL CALENDAR BUTTON
+        ================================================== -->
+
+        <div class="upcoming-events-calendar"
+             data-aos="fade-up"
+             data-aos-duration="800"
+             data-aos-delay="600">
+
+            <a href="404.html"
+               class="upcoming-events-calendar-btn">
+
+                View Full Calendar
+
+                <i class="fas fa-calendar-days"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     EVENT HIGHLIGHTS SECTION
+========================================================= -->
+
+<section class="event-highlights-section" id="event-highlights">
+
+    <div class="event-highlights-container">
+
+        <!-- =================================================
+             SECTION HEADING
+        ================================================== -->
+
+        <div class="event-highlights-heading"
+             data-aos="fade-up"
+             data-aos-duration="900">
+
+            <div class="event-highlights-title-row">
+
+                <span class="event-highlights-line"></span>
+
+                <span class="event-highlights-dot">•</span>
+
+                <h2>Event Highlights</h2>
+
+                <span class="event-highlights-dot">•</span>
+
+                <span class="event-highlights-line"></span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             HIGHLIGHTS GRID
+        ================================================== -->
+
+        <div class="event-highlights-grid">
+
+
+            <!-- =================================================
+                 HIGHLIGHT 01
+            ================================================== -->
+
+            <article class="event-highlight-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="100">
+
+                <div class="event-highlight-image">
+
+                    <img
+                        src="Cultural Celebrations.webp"
+                        alt="Cultural Celebrations"
+                    >
+
+                    <div class="event-highlight-overlay"></div>
+
+                    <div class="event-highlight-icon">
+                        <i class="fas fa-masks-theater"></i>
+                    </div>
+
+                    <div class="event-highlight-content">
+
+                        <h3>
+                            Cultural Celebrations
+                        </h3>
+
+                        <p>
+                            Celebrating traditions, creativity and diversity.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 HIGHLIGHT 02
+            ================================================== -->
+
+            <article class="event-highlight-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="200">
+
+                <div class="event-highlight-image">
+
+                    <img
+                        src="Academic Competitions.webp"
+                        alt="Academic Competitions"
+                    >
+
+                    <div class="event-highlight-overlay"></div>
+
+                    <div class="event-highlight-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="event-highlight-content">
+
+                        <h3>
+                            Academic Competitions
+                        </h3>
+
+                        <p>
+                            Encouraging curiosity, knowledge and excellence.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 HIGHLIGHT 03
+            ================================================== -->
+
+            <article class="event-highlight-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="300">
+
+                <div class="event-highlight-image">
+
+                    <img
+                        src="Sports Activities.webp"
+                        alt="Sports Activities"
+                    >
+
+                    <div class="event-highlight-overlay"></div>
+
+                    <div class="event-highlight-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+
+                    <div class="event-highlight-content">
+
+                        <h3>
+                            Sports <br> Activities
+                        </h3>
+
+                        <p>
+                            Building strength, teamwork and sportsmanship.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 HIGHLIGHT 04
+            ================================================== -->
+
+            <article class="event-highlight-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="400">
+
+                <div class="event-highlight-image">
+
+                    <img
+                        src="Community Outreach.webp"
+                        alt="Community Outreach"
+                    >
+
+                    <div class="event-highlight-overlay"></div>
+
+                    <div class="event-highlight-icon">
+                        <i class="fas fa-hands-holding-child"></i>
+                    </div>
+
+                    <div class="event-highlight-content">
+
+                        <h3>
+                            Community Outreach
+                        </h3>
+
+                        <p>
+                            Developing empathy, responsibility and service.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 HIGHLIGHT 05
+            ================================================== -->
+
+            <article class="event-highlight-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="500">
+
+                <div class="event-highlight-image">
+
+                    <img
+                        src="Award Ceremonies.webp"
+                        alt="Award Ceremonies"
+                    >
+
+                    <div class="event-highlight-overlay"></div>
+
+                    <div class="event-highlight-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+
+                    <div class="event-highlight-content">
+
+                        <h3>
+                            Award <br> Ceremonies
+                        </h3>
+
+                        <p>
+                            Recognizing achievements and inspiring success.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     EVENTS BY CATEGORY SECTION
+========================================================= -->
+
+<section class="events-category-section" id="event-categories">
+
+    <div class="events-category-container">
+
+        <!-- =================================================
+             SECTION HEADING
+        ================================================== -->
+
+        <div class="events-category-heading"
+             data-aos="fade-up"
+             data-aos-duration="900">
+
+            <div class="events-category-title-row">
+
+                <span class="events-category-line"></span>
+
+                <span class="events-category-dot">•</span>
+
+                <h2>Events by Category</h2>
+
+                <span class="events-category-dot">•</span>
+
+                <span class="events-category-line"></span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             CATEGORY GRID
+        ================================================== -->
+
+        <div class="events-category-grid">
+
+
+            <!-- =================================================
+                 CATEGORY 01 - ACADEMICS
+            ================================================== -->
+
+            <article class="events-category-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="100">
+
+                <div class="events-category-icon academics-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+
+                <div class="events-category-content">
+
+                    <h3>
+                        Academics
+                    </h3>
+
+                    <p>
+                        Quiz, debates, Olympiads and more activities
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 CATEGORY 02 - ARTS & CULTURE
+            ================================================== -->
+
+            <article class="events-category-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="200">
+
+                <div class="events-category-icon arts-icon">
+                    <i class="fas fa-palette"></i>
+                </div>
+
+                <div class="events-category-content">
+
+                    <h3>
+                        Arts &amp; Culture
+                    </h3>
+
+                    <p>
+                        Music, dance, art,
+                        drama and cultural events
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 CATEGORY 03 - SPORTS
+            ================================================== -->
+
+            <article class="events-category-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="300">
+
+                <div class="events-category-icon sports-icon">
+                    <i class="fas fa-running"></i>
+                </div>
+
+                <div class="events-category-content">
+
+                    <h3>
+                        Sports
+                    </h3>
+
+                    <p>
+                        Sports meets,
+                        tournaments and fitness activities
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 CATEGORY 04 - CLUBS & ACTIVITIES
+            ================================================== -->
+
+            <article class="events-category-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="400">
+
+                <div class="events-category-icon clubs-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+
+                <div class="events-category-content">
+
+                    <h3>
+                        Clubs &amp; Activities
+                    </h3>
+
+                    <p>
+                        Club meets,
+                        workshops and skill-building
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 CATEGORY 05 - COMMUNITY SERVICE
+            ================================================== -->
+
+            <article class="events-category-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="500">
+
+                <div class="events-category-icon community-icon">
+                    <i class="fas fa-hand-holding-heart"></i>
+                </div>
+
+                <div class="events-category-content">
+
+                    <h3>
+                        Community
+                    </h3>
+
+                    <p>
+                        Social initiatives and
+                        environmental activities
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 CATEGORY 06 - CELEBRATIONS
+            ================================================== -->
+
+            <article class="events-category-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="600">
+
+                <div class="events-category-icon celebrations-icon">
+                    <i class="fas fa-award"></i>
+                </div>
+
+                <div class="events-category-content">
+
+                    <h3>
+                        Celebrations
+                    </h3>
+
+                    <p>
+                        Festivals, annual days
+                        and special celebrations
+                    </p>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+ 
+<!-- =========================================================
+     PAST EVENTS / EVENT GALLERY SECTION
+========================================================= -->
+
+<section class="past-events-section" id="past-events">
+
+    <div class="past-events-container">
+
+        <!-- =================================================
+             SECTION HEADING
+        ================================================== -->
+
+        <div class="past-events-heading"
+             data-aos="fade-up"
+             data-aos-duration="900">
+
+            <div class="past-events-title-row">
+
+                <span class="past-events-line"></span>
+
+                <span class="past-events-dot">•</span>
+
+                <h2>Glimpses of Our Past Events</h2>
+
+                <span class="past-events-dot">•</span>
+
+                <span class="past-events-line"></span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             PAST EVENTS GALLERY
+        ================================================== -->
+
+        <div class="past-events-grid">
+
+
+            <!-- =================================================
+                 EVENT PHOTO 01
+            ================================================== -->
+
+            <article class="past-event-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="100">
+
+                <div class="past-event-image">
+
+                    <img
+                        src="Past Event 1.webp"
+                        alt="Past school event presentation"
+                    >
+
+                    <div class="past-event-overlay">
+
+                        <div class="past-event-view-icon">
+                            <i class="fas fa-expand"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 EVENT PHOTO 02
+            ================================================== -->
+
+            <article class="past-event-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="200">
+
+                <div class="past-event-image">
+
+                    <img
+                        src="Past Event 2.webp"
+                        alt="Students attending an academic event"
+                    >
+
+                    <div class="past-event-overlay">
+
+                        <div class="past-event-view-icon">
+                            <i class="fas fa-expand"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 EVENT PHOTO 03
+            ================================================== -->
+
+            <article class="past-event-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="300">
+
+                <div class="past-event-image">
+
+                    <img
+                        src="Past Event 3.webp"
+                        alt="School forum and presentation event"
+                    >
+
+                    <div class="past-event-overlay">
+
+                        <div class="past-event-view-icon">
+                            <i class="fas fa-expand"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 EVENT PHOTO 04
+            ================================================== -->
+
+            <article class="past-event-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="400">
+
+                <div class="past-event-image">
+
+                    <img
+                        src="Past Event 4.webp"
+                        alt="Students participating in a school event"
+                    >
+
+                    <div class="past-event-overlay">
+
+                        <div class="past-event-view-icon">
+                            <i class="fas fa-expand"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 EVENT PHOTO 05
+            ================================================== -->
+
+            <article class="past-event-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="500">
+
+                <div class="past-event-image">
+
+                    <img
+                        src="Past Event 5.webp"
+                        alt="Past school celebration event"
+                    >
+
+                    <div class="past-event-overlay">
+
+                        <div class="past-event-view-icon">
+                            <i class="fas fa-expand"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+
+        <!-- =================================================
+             VIEW MORE PHOTOS BUTTON
+        ================================================== -->
+
+        <div class="past-events-button-wrapper"
+             data-aos="fade-up"
+             data-aos-duration="800"
+             data-aos-delay="600">
+
+            <a href="404.html"
+               class="past-events-button">
+
+                <i class="far fa-images"></i>
+
+                <span>View More Photos</span>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     GUEST SPEAKERS SECTION
+========================================================= -->
+
+<section class="guest-speakers-section" id="guest-speakers">
+
+    <div class="guest-speakers-container">
+
+        <!-- =================================================
+             SECTION HEADING
+        ================================================== -->
+
+        <div class="guest-speakers-heading"
+             data-aos="fade-up"
+             data-aos-duration="900">
+
+            <div class="guest-speakers-title-row">
+
+                <span class="guest-speakers-line"></span>
+
+                <span class="guest-speakers-dot">•</span>
+
+                <h2>Inspiring Voices: Our Guest Speakers</h2>
+
+                <span class="guest-speakers-dot">•</span>
+
+                <span class="guest-speakers-line"></span>
+
+            </div>
+
+            <p>
+                Meet the experts and leaders who share their insights with our students.
+            </p>
+
+        </div>
+
+
+        <!-- =================================================
+             GUEST SPEAKERS GRID
+        ================================================== -->
+
+        <div class="guest-speakers-grid">
+
+
+            <!-- =================================================
+                 SPEAKER 01
+            ================================================== -->
+
+            <article class="guest-speaker-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="100">
+
+                <div class="guest-speaker-image">
+
+                    <img
+                        src="Dr. Helena Vance.webp"
+                        alt="Dr. Helena Vance"
+                    >
+
+                </div>
+
+                <div class="guest-speaker-content">
+
+                    <h3>
+                        Dr. Helena Vance
+                    </h3>
+
+                    <h4>
+                        Educational Psychologist
+                    </h4>
+
+                    <p>
+                        Expert in child development and cognitive learning strategies.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 SPEAKER 02
+            ================================================== -->
+
+            <article class="guest-speaker-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="200">
+
+                <div class="guest-speaker-image">
+
+                    <img
+                        src="Capt. Raj Singh.webp"
+                        alt="Capt. Raj Singh"
+                    >
+
+                </div>
+
+                <div class="guest-speaker-content">
+
+                    <h3>
+                        Capt. Raj Singh
+                    </h3>
+
+                    <h4>
+                        Environmental Activist
+                    </h4>
+
+                    <p>
+                        Leading global initiatives for ocean conservation and sustainability.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 SPEAKER 03
+            ================================================== -->
+
+            <article class="guest-speaker-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="300">
+
+                <div class="guest-speaker-image">
+
+                    <img
+                        src="Elena Moretti.webp"
+                        alt="Elena Moretti"
+                    >
+
+                </div>
+
+                <div class="guest-speaker-content">
+
+                    <h3>
+                        Elena Moretti
+                    </h3>
+
+                    <h4>
+                        Award-winning Author
+                    </h4>
+
+                    <p>
+                        Inspiring young minds through the power of storytelling and literature.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 SPEAKER 04
+            ================================================== -->
+
+            <article class="guest-speaker-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="400">
+
+                <div class="guest-speaker-image">
+
+                    <img
+                        src="Marcus Thorne.webp"
+                        alt="Marcus Thorne"
+                    >
+
+                </div>
+
+                <div class="guest-speaker-content">
+
+                    <h3>
+                        Marcus Thorne
+                    </h3>
+
+                    <h4>
+                        Tech Innovator
+                    </h4>
+
+                    <p>
+                        Pioneer in educational technology and future-ready skills.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+ <!-- =========================================================
+     OUR COMMUNITY / TESTIMONIALS SECTION
+========================================================= -->
+
+<section class="community-section" id="our-community">
+
+    <div class="community-container">
+
+        <!-- =================================================
+             SECTION HEADING
+        ================================================== -->
+
+        <div class="community-heading"
+             data-aos="fade-down"
+             data-aos-duration="900">
+
+            <div class="community-title-row">
+
+                <span class="community-line"></span>
+
+                <span class="community-dot">•</span>
+
+                <h2>Hear from Our Community</h2>
+
+                <span class="community-dot">•</span>
+
+                <span class="community-line"></span>
+
+            </div>
+
+            <p>
+                Voices of students and parents from our recent events
+            </p>
+
+        </div>
+
+
+        <!-- =================================================
+             TESTIMONIAL GRID
+        ================================================== -->
+
+        <div class="community-grid">
+
+
+            <!-- =================================================
+                 TESTIMONIAL 01
+            ================================================== -->
+
+            <article class="community-card"
+                     data-aos="fade-right"
+                     data-aos-duration="900"
+                     data-aos-delay="100">
+
+                <div class="community-quote">
+                    <i class="fas fa-quote-left"></i>
+                </div>
+
+                <p class="community-testimonial">
+                    "The Annual Sports Meet was incredible!
+                    The organization and the spirit of sportsmanship
+                    among students were truly inspiring."
+                </p>
+
+                <div class="community-user">
+
+                    <div class="community-avatar">
+                        SM
+                    </div>
+
+                    <div class="community-user-info">
+
+                        <h3>
+                            Sarah Mitchell
+                        </h3>
+
+                        <span>
+                            Parent
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 TESTIMONIAL 02
+            ================================================== -->
+
+            <article class="community-card"
+                     data-aos="fade-up"
+                     data-aos-duration="900"
+                     data-aos-delay="250">
+
+                <div class="community-quote">
+                    <i class="fas fa-quote-left"></i>
+                </div>
+
+                <p class="community-testimonial">
+                    "Participating in the Inter-School 
+                    Quiz Competition helped me build confidence 
+                    and meet students from different backgrounds successfully."
+                </p>
+
+                <div class="community-user">
+
+                    <div class="community-avatar">
+                        AK
+                    </div>
+
+                    <div class="community-user-info">
+
+                        <h3>
+                            Arjun Kapoor
+                        </h3>
+
+                        <span>
+                            Grade 11 Student
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 TESTIMONIAL 03
+            ================================================== -->
+
+            <article class="community-card"
+                     data-aos="fade-left"
+                     data-aos-duration="900"
+                     data-aos-delay="400">
+
+                <div class="community-quote">
+                    <i class="fas fa-quote-left"></i>
+                </div>
+
+                <p class="community-testimonial">
+                    "The Cultural Night is the highlight of my year. 
+                    It's a beautiful way to celebrate our rich and 
+                    diverse cultural traditions and vibrant talents."
+                </p>
+
+                <div class="community-user">
+
+                    <div class="community-avatar">
+                        EL
+                    </div>
+
+                    <div class="community-user-info">
+
+                        <h3>
+                            Emily Lawson
+                        </h3>
+
+                        <span>
+                            Grade 9 Student
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+ 
+<!-- =========================================================
+     FREQUENTLY ASKED QUESTIONS SECTION
+========================================================= -->
+
+<section class="faq-section" id="faq">
+
+    <div class="faq-container">
+
+        <!-- =================================================
+             SECTION HEADING
+        ================================================== -->
+
+        <div class="faq-heading"
+             data-aos="fade-down"
+             data-aos-duration="900">
+
+            <div class="faq-title-row">
+
+                <span class="faq-line"></span>
+
+                <span class="faq-dot">•</span>
+
+                <h2>Frequently Asked Questions</h2>
+
+                <span class="faq-dot">•</span>
+
+                <span class="faq-line"></span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             FAQ LIST
+        ================================================== -->
+
+        <div class="faq-list">
+
+
+            <!-- =================================================
+                 FAQ 01
+            ================================================== -->
+
+            <div class="faq-item"
+                 data-aos="fade-right"
+                 data-aos-duration="800"
+                 data-aos-delay="100">
+
+                <button class="faq-question"
+                        type="button"
+                        aria-expanded="true">
+
+                    <span>
+                        How do I register for an upcoming event?
+                    </span>
+
+                    <i class="fas fa-chevron-down"></i>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Registration can be done through the
+                        "View Details" button on the event card or
+                        via the student portal. For inter-school
+                        events, please contact the administration office.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 FAQ 02
+            ================================================== -->
+
+            <div class="faq-item"
+                 data-aos="fade-up"
+                 data-aos-duration="800"
+                 data-aos-delay="200">
+
+                <button class="faq-question"
+                        type="button"
+                        aria-expanded="true">
+
+                    <span>
+                        Can parents volunteer for school activities?
+                    </span>
+
+                    <i class="fas fa-chevron-down"></i>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Yes! We welcome parent volunteers. Please fill
+                        out the volunteer form in the "Community Service"
+                        section or email events coordinator.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 FAQ 03
+            ================================================== -->
+
+            <div class="faq-item"
+                 data-aos="fade-left"
+                 data-aos-duration="800"
+                 data-aos-delay="300">
+
+                <button class="faq-question"
+                        type="button"
+                        aria-expanded="true">
+
+                    <span>
+                        Are events open to the general public?
+                    </span>
+
+                    <i class="fas fa-chevron-down"></i>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Most events are for students and parents only.
+                        However, major festivals and sports meets are often
+                        open to the public. Check the specific event details
+                        for attendance policies.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     SUPPORT OUR EVENTS SECTION
+========================================================= -->
+
+<section class="support-events-section" id="support-events">
+
+    <div class="support-events-container">
+
+        <!-- =================================================
+             SECTION HEADING
+        ================================================== -->
+
+        <div class="support-events-heading"
+             data-aos="fade-down"
+             data-aos-duration="900">
+
+            <div class="support-events-title-row">
+
+                <span class="support-events-line"></span>
+
+                <span class="support-events-dot">•</span>
+
+                <h2>Support Our Events</h2>
+
+                <span class="support-events-dot">•</span>
+
+                <span class="support-events-line"></span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             SUPPORT OPTIONS
+        ================================================== -->
+
+        <div class="support-events-grid">
+
+
+            <!-- =================================================
+                 VOLUNTEER CARD
+            ================================================== -->
+
+            <article class="support-event-card volunteer-card"
+                     data-aos="fade-right"
+                     data-aos-duration="900"
+                     data-aos-delay="100">
+
+                <div class="support-event-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+
+                <div class="support-event-content">
+
+                    <h3>
+                        Become a Volunteer
+                    </h3>
+
+                    <p>
+                        Join our team of parent volunteers to help organize
+                        and manage school events. Your contribution makes
+                        a difference!
+                    </p>
+
+                </div>
+
+                <a href="404.html"
+                   class="support-event-btn volunteer-btn">
+
+                    <span>Volunteer Now</span>
+
+                </a>
+
+            </article>
+
+
+            <!-- =================================================
+                 CORPORATE SPONSORSHIP CARD
+            ================================================== -->
+
+            <article class="support-event-card sponsorship-card"
+                     data-aos="fade-left"
+                     data-aos-duration="900"
+                     data-aos-delay="250">
+
+                <div class="support-event-icon sponsorship-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+
+                <div class="support-event-content">
+
+                    <h3>
+                        Corporate Sponsorship
+                    </h3>
+
+                    <p>
+                        Partner with us to support school initiatives
+                        and gain visibility within our community.
+                    </p>
+
+                </div>
+
+                <a href="404.html"
+                   class="support-event-btn sponsorship-btn">
+
+                    <span>Partner With Us</span>
+
+                </a>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+ 
+<!-- =========================================================
+     FOOTER SECTION
+========================================================= -->
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <!-- =================================================
+             FOOTER MAIN CONTENT
+        ================================================== -->
+
+        <div class="footer-main">
+
+            <!-- =================================================
+                 BRAND / ABOUT
+            ================================================== -->
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    <img
+                        src="Stackly-logo.webp"
+                        alt="Stackly Education"
+                    >
+                </a>
+
+                <p class="footer-description">
+                    Empowering students to achieve academic excellence
+                    and personal growth through holistic and innovative
+                    learning environment.
+                </p>
+
+                <!-- SOCIAL ICONS -->
+
+                <div class="footer-social">
+
+                    <a href="404.html" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="404.html" aria-label="Twitter">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+
+                    <a href="404.html" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 QUICK LINKS
+            ================================================== -->
+
+            <div class="footer-column">
+
+                <h3 class="footer-title">
+                    QUICK LINKS
+                </h3>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="academics.html">Academics</a>
+                    </li>
+
+                    <li>
+                        <a href="admissions.html">Admissions</a>
+                    </li>
+
+                    <li>
+                        <a href="facilities.html">Facilities</a>
+                    </li>
+
+                    <li>
+                        <a href="events.html">Events</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- =================================================
+                 PROGRAMS
+            ================================================== -->
+
+            <div class="footer-column">
+
+                <h3 class="footer-title">
+                    PROGRAMS
+                </h3>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="404.html">
+                            Pre-Primary
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="404.html">
+                            Primary School
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="404.html">
+                            Middle School
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="404.html">
+                            High School
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- =================================================
+                 NEWSLETTER / CONTACT
+            ================================================== -->
+
+            <div class="footer-newsletter">
+
+                <h3 class="footer-title">
+                    NEWSLETTER
+                </h3>
+
+                <form
+                    class="newsletter-form"
+                    action="#"
+                    method="post"
+                >
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Your email address"
+                        aria-label="Your email address"
+                        required
+                    >
+
+                    <button type="submit">
+                        Subscribe
+                    </button>
+
+                </form>
+
+
+                <!-- CONTACT DETAILS -->
+
+                <div class="footer-contact">
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon">
+                            <i class="fas fa-location-dot"></i>
+                        </span>
+
+                        <p>
+                            123 Education Lane,<br>
+                            Knowledge City
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </span>
+
+                        <a href="tel:+15551234567">
+                            +1 (555) 123-4567
+                        </a>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </span>
+
+                        <a href="mailto:info@stacklyschool.edu">
+                            info@stacklyschool.edu
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             FOOTER BOTTOM
+        ================================================== -->
+
+        <div class="footer-bottom">
+
+            <p class="copyright">
+                © 2024 Stackly School Education.
+                All rights reserved.
+            </p>
+
+            <div class="footer-legal">
+
+                <a href="404.html">
+                    Privacy Policy
+                </a>
+
+                <a href="404.html">
+                    Terms of Service
+                </a>
+
+                <a href="404.html">
+                    Sitemap
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- =========================================================
+     AOS JAVASCRIPT
+========================================================= -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================= -->
+
+    <script src="index.js"></script>
+
+</body>
+</html>

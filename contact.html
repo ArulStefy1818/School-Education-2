@@ -1,0 +1,1721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Stackly Education</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- =========================================================
+     AOS ANIMATION CSS
+========================================================= -->
+<link
+    href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+    rel="stylesheet"
+>
+</head>
+
+<body>
+
+
+    <!-- =========================================================
+         HEADER
+    ========================================================= -->
+
+    <header class="main-header" id="header">
+
+        <div class="header-container">
+
+            <!-- LOGO -->
+            <!-- LOGO -->
+<a href="index.html" class="logo">
+    <img
+        src="Stackly-logo.webp"
+        alt="Stackly Education"
+        class="logo-img"
+    >
+</a>
+
+
+            <!-- DESKTOP NAV -->
+            <nav class="desktop-nav">
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="academics.html">Academics</a>
+
+                <a href="admissions.html">Admissions</a>
+
+                <a href="facilities.html">Facilities</a>
+
+                <a href="events.html">Events</a>
+
+                <a href="contact.html">Contact</a>
+
+                <a href="services.html">Services</a>
+
+            </nav>
+
+
+            <!-- DESKTOP APPLY BUTTON -->
+            <a href="login.html"><button class="apply-btn">
+                Login
+            </button></a>
+
+
+            <!-- HAMBURGER -->
+            <button
+                class="hamburger"
+                id="openMenu"
+                aria-label="Open Menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================================================
+         MOBILE OVERLAY
+    ========================================================= -->
+
+    <div
+        class="menu-overlay"
+        id="menuOverlay"
+    ></div>
+
+
+
+    <!-- =========================================================
+         MOBILE MENU
+    ========================================================= -->
+
+    <aside
+        class="mobile-menu"
+        id="mobileMenu"
+    >
+
+        <!-- MOBILE MENU HEADER -->
+
+        <div class="mobile-menu-top">
+
+            <!-- MOBILE LOGO -->
+<a href="index.html" class="mobile-logo">
+    <img
+        src="Stackly-logo.webp"
+        alt="Stackly Education"
+        class="mobile-logo-img"
+    >
+</a>
+
+            <!-- EXIT / CLOSE -->
+            <button
+                class="close-menu"
+                id="closeMenu"
+                aria-label="Close Menu"
+            >
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+
+        <!-- MOBILE LINKS -->
+
+        <nav class="mobile-nav">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="academics.html">Academics</a>
+
+            <a href="admissions.html">Admissions</a>
+
+            <a href="facilities.html">Facilities</a>
+
+            <a href="events.html">Events</a>
+
+            <a href="contact.html">Contact</a>
+
+            <a href="services.html">Services</a>
+
+        </nav>
+
+
+        <a href="login.html"><button class="mobile-apply">
+            Login
+        </button></a>
+
+    </aside>
+
+<!-- =========================================================
+     CONTACT HERO / HEADING SECTION
+========================================================= -->
+
+<section class="contact-hero-section" id="contact-hero">
+
+    <!-- Background Overlay -->
+    <div class="contact-hero-overlay"></div>
+
+    <div class="contact-hero-container">
+
+        <!-- =================================================
+             MAIN HEADING
+        ================================================== -->
+
+        <h1
+            class="contact-hero-title"
+            data-aos="fade-down"
+            data-aos-duration="1000"
+        >
+            We’d Love to Hear From You
+        </h1>
+
+
+        <!-- =================================================
+             DESCRIPTION
+        ================================================== -->
+
+        <p
+            class="contact-hero-description"
+            data-aos="fade-up"
+            data-aos-duration="900"
+            data-aos-delay="200"
+        >
+            Have questions about admissions, academics, campus visits,
+            or school programs? Our team is here to help.
+        </p>
+
+
+        <!-- =================================================
+             ACTION BUTTONS
+        ================================================== -->
+
+        <div
+            class="contact-hero-buttons"
+            data-aos="zoom-in"
+            data-aos-duration="800"
+            data-aos-delay="400"
+        >
+
+            <!-- SEND ENQUIRY -->
+
+            <a
+                href="404.html"
+                class="contact-hero-btn enquiry-btn"
+                data-aos="fade-right"
+                data-aos-duration="700"
+                data-aos-delay="500"
+            >
+                <i class="fas fa-paper-plane"></i>
+                <span>Send an Enquiry</span>
+            </a>
+
+
+            <!-- GET DIRECTIONS -->
+
+            <a
+                href="404.html"
+                class="contact-hero-btn direction-btn"
+                data-aos="fade-left"
+                data-aos-duration="700"
+                data-aos-delay="600"
+            >
+                <i class="fas fa-location-dot"></i>
+                <span>Get Directions</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     CONTACT INFORMATION SECTION
+========================================================= -->
+
+<section class="contact-info-section" id="contact-info">
+
+    <div class="contact-info-container">
+
+        <!-- =================================================
+             CONTACT CARD 01 - VISIT US
+        ================================================== -->
+
+        <article class="contact-info-card"
+                 data-aos="fade-right"
+                 data-aos-duration="900"
+                 data-aos-delay="100">
+
+            <div class="contact-info-icon">
+                <i class="fas fa-location-dot"></i>
+            </div>
+
+            <h3>Visit Us</h3>
+
+            <p>
+                123 Excellence Way,<br>
+                Academic District, Tirupati<br>
+                517501
+            </p>
+
+        </article>
+
+
+        <!-- =================================================
+             CONTACT CARD 02 - CALL US
+        ================================================== -->
+
+        <article class="contact-info-card"
+                 data-aos="fade-up"
+                 data-aos-duration="900"
+                 data-aos-delay="200">
+
+            <div class="contact-info-icon">
+                <i class="fas fa-phone"></i>
+            </div>
+
+            <h3>Call Us</h3>
+
+            <p>
+                +91 98765 43210<br>
+                +91 87654 32109
+            </p>
+
+        </article>
+
+
+        <!-- =================================================
+             CONTACT CARD 03 - EMAIL US
+        ================================================== -->
+
+        <article class="contact-info-card"
+                 data-aos="zoom-in"
+                 data-aos-duration="900"
+                 data-aos-delay="300">
+
+            <div class="contact-info-icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+
+            <h3>Email Us</h3>
+
+            <p>
+                info@excellence.edu<br>
+                admissions@excellence.edu
+            </p>
+
+        </article>
+
+
+        <!-- =================================================
+             CONTACT CARD 04 - OFFICE HOURS
+        ================================================== -->
+
+        <article class="contact-info-card"
+                 data-aos="fade-left"
+                 data-aos-duration="900"
+                 data-aos-delay="400">
+
+            <div class="contact-info-icon">
+                <i class="fas fa-clock"></i>
+            </div>
+
+            <h3>Office Hours</h3>
+
+            <p>
+                Mon - Fri: 8:00 AM - 4:00 PM<br>
+                Sat: 9:00 AM - 1:00 PM
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     DEPARTMENT CONTACTS SECTION
+========================================================= -->
+
+<section class="department-contacts-section" id="department-contacts">
+
+    <div class="department-contacts-container">
+
+        <!-- =================================================
+             SECTION HEADING
+        ================================================== -->
+
+        <div class="department-contacts-heading"
+             data-aos="fade-down"
+             data-aos-duration="900">
+
+            <h2>Department Contacts</h2>
+
+        </div>
+
+
+        <!-- =================================================
+             DEPARTMENT CONTACT GRID
+        ================================================== -->
+
+        <div class="department-contacts-grid">
+
+
+            <!-- =================================================
+                 ADMISSIONS OFFICE
+            ================================================== -->
+
+            <article class="department-contact-card"
+                     data-aos="fade-right"
+                     data-aos-duration="800"
+                     data-aos-delay="100">
+
+                <h3>Admissions Office</h3>
+
+                <div class="department-contact-detail">
+
+                    <i class="fas fa-phone"></i>
+
+                    <a href="tel:+919876543212">
+                        +91 98765 43212
+                    </a>
+
+                </div>
+
+                <div class="department-contact-detail">
+
+                    <i class="fas fa-envelope"></i>
+
+                    <a href="mailto:admissions@excellence.edu">
+                        admissions@excellence.edu
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 ACADEMIC OFFICE
+            ================================================== -->
+
+            <article class="department-contact-card"
+                     data-aos="fade-up"
+                     data-aos-duration="800"
+                     data-aos-delay="200">
+
+                <h3>Academic Office</h3>
+
+                <div class="department-contact-detail">
+
+                    <i class="fas fa-phone"></i>
+
+                    <a href="tel:+919876543213">
+                        +91 98765 43213
+                    </a>
+
+                </div>
+
+                <div class="department-contact-detail">
+
+                    <i class="fas fa-envelope"></i>
+
+                    <a href="mailto:academics@excellence.edu">
+                        academics@excellence.edu
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 ADMINISTRATION
+            ================================================== -->
+
+            <article class="department-contact-card"
+                     data-aos="zoom-in"
+                     data-aos-duration="800"
+                     data-aos-delay="300">
+
+                <h3>Administration</h3>
+
+                <div class="department-contact-detail">
+
+                    <i class="fas fa-phone"></i>
+
+                    <a href="tel:+919876543214">
+                        +91 98765 43214
+                    </a>
+
+                </div>
+
+                <div class="department-contact-detail">
+
+                    <i class="fas fa-envelope"></i>
+
+                    <a href="mailto:admin@excellence.edu">
+                        admin@excellence.edu
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================================
+                 TRANSPORT
+            ================================================== -->
+
+            <article class="department-contact-card"
+                     data-aos="fade-left"
+                     data-aos-duration="800"
+                     data-aos-delay="400">
+
+                <h3>Transport</h3>
+
+                <div class="department-contact-detail">
+
+                    <i class="fas fa-phone"></i>
+
+                    <a href="tel:+919876543215">
+                        +91 98765 43215
+                    </a>
+
+                </div>
+
+                <div class="department-contact-detail">
+
+                    <i class="fas fa-envelope"></i>
+
+                    <a href="mailto:transport@excellence.edu">
+                        transport@excellence.edu
+                    </a>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+ 
+<!-- =========================================================
+     CONTACT ENQUIRY SECTION
+========================================================= -->
+
+<section class="contact-enquiry-section" id="contact-enquiry">
+
+    <div class="contact-enquiry-container">
+
+        <!-- =================================================
+             IMAGE
+        ================================================== -->
+
+        <div class="contact-enquiry-image"
+             data-aos="fade-right"
+             data-aos-duration="1000"
+             data-aos-delay="100">
+
+            <img
+                src="contact-enquiry.webp"
+                alt="School staff member"
+            >
+
+        </div>
+
+
+        <!-- =================================================
+             CONTACT FORM
+        ================================================== -->
+
+        <div class="contact-enquiry-form"
+             data-aos="fade-left"
+             data-aos-duration="1000"
+             data-aos-delay="250">
+
+            <div class="contact-form-heading"
+                 data-aos="fade-down"
+                 data-aos-duration="800"
+                 data-aos-delay="400">
+
+                <h2>
+                    Have a Question? Let’s<br>
+                    Connect.
+                </h2>
+
+            </div>
+
+
+            <form action="#" method="post" class="enquiry-form">
+
+                <!-- NAME + EMAIL -->
+
+                <div class="form-row"
+                     data-aos="fade-up"
+                     data-aos-duration="700"
+                     data-aos-delay="450">
+
+                    <div class="form-group">
+
+                        <label for="contact-name">
+                            Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="contact-name"
+                            name="name"
+                            placeholder=""
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="contact-email">
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="contact-email"
+                            name="email"
+                            placeholder=""
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- PHONE + GRADE -->
+
+                <div class="form-row"
+                     data-aos="fade-up"
+                     data-aos-duration="700"
+                     data-aos-delay="550">
+
+                    <div class="form-group">
+
+                        <label for="contact-phone">
+                            Phone
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="contact-phone"
+                            name="phone"
+                            placeholder=""
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="student-grade">
+                            Student Grade
+                        </label>
+
+                        <input
+                            type="text"
+                            id="student-grade"
+                            name="student_grade"
+                            placeholder=""
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- =====================================================
+     ENQUIRY TYPE
+===================================================== -->
+
+<div class="form-group full-width"
+     data-aos="fade-up"
+     data-aos-duration="700"
+     data-aos-delay="650">
+
+    <label for="enquiry-dropdown">
+        Enquiry Type
+    </label>
+
+    <div class="custom-dropdown" id="enquiry-dropdown">
+
+        <button
+            type="button"
+            class="dropdown-toggle"
+            aria-expanded="false"
+        >
+            <span class="dropdown-selected">
+                Admissions
+            </span>
+
+            <i class="fas fa-chevron-down"></i>
+        </button>
+
+
+        <div class="dropdown-menu">
+
+            <button
+                type="button"
+                class="dropdown-option active"
+                data-value="admissions"
+            >
+                Admissions
+            </button>
+
+            <button
+                type="button"
+                class="dropdown-option"
+                data-value="academics"
+            >
+                Academics
+            </button>
+
+            <button
+                type="button"
+                class="dropdown-option"
+                data-value="campus-visit"
+            >
+                Campus Visit
+            </button>
+
+            <button
+                type="button"
+                class="dropdown-option"
+                data-value="events"
+            >
+                Events
+            </button>
+
+            <button
+                type="button"
+                class="dropdown-option"
+                data-value="general"
+            >
+                General Enquiry
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Hidden value submitted with the form -->
+    <input
+        type="hidden"
+        name="enquiry_type"
+        id="enquiry-type"
+        value="admissions"
+    >
+
+</div>
+
+
+                <!-- MESSAGE -->
+
+                <div class="form-group full-width"
+                     data-aos="fade-up"
+                     data-aos-duration="700"
+                     data-aos-delay="750">
+
+                    <label for="contact-message">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="contact-message"
+                        name="message"
+                        rows="4"
+                        placeholder=""
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- SUBMIT BUTTON -->
+
+                <button
+                    type="submit"
+                    class="contact-submit-btn"
+                    data-aos="zoom-in"
+                    data-aos-duration="700"
+                    data-aos-delay="850"
+                >
+                    Submit Enquiry
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     VISIT OUR CAMPUS SECTION
+========================================================= -->
+
+<section class="visit-campus-section">
+
+    <div class="visit-campus-container">
+
+        <!-- Campus Image -->
+        <div class="visit-campus-image"
+             data-aos="fade-right"
+             data-aos-duration="1200"
+             data-aos-easing="ease-out-cubic">
+
+            <img src="campus.webp"
+                 alt="Our Campus">
+
+        </div>
+
+
+        <!-- Campus Content -->
+        <div class="visit-campus-content">
+
+            <!-- Heading -->
+            <h2 data-aos="fade-down"
+                data-aos-duration="900"
+                data-aos-delay="200">
+                Visit Our Campus
+            </h2>
+
+
+            <!-- Description -->
+            <p class="visit-campus-description"
+               data-aos="fade-up"
+               data-aos-duration="900"
+               data-aos-delay="350">
+
+                Experience our state-of-the-art facilities and beautiful
+                grounds. We welcome prospective students and parents for
+                guided tours and visits.
+
+            </p>
+
+
+            <!-- Contact Information -->
+            <div class="visit-campus-details">
+
+                <!-- Address -->
+                <div class="visit-detail"
+                     data-aos="fade-left"
+                     data-aos-duration="800"
+                     data-aos-delay="500">
+
+                    <div class="visit-detail-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+
+                    <div class="visit-detail-text">
+                        <strong>Address</strong>
+
+                        <span>
+                            123 Excellence Way,<br>
+                            Academic District, Tirupati 517501
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <!-- Phone -->
+                <div class="visit-detail"
+                     data-aos="fade-left"
+                     data-aos-duration="800"
+                     data-aos-delay="650">
+
+                    <div class="visit-detail-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+
+                    <div class="visit-detail-text">
+                        <strong>Phone</strong>
+
+                        <span>
+                            +91 98765 43210
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Button -->
+            <div data-aos="zoom-in"
+                 data-aos-duration="800"
+                 data-aos-delay="800">
+
+                <a href="404.html"
+                   class="visit-campus-btn">
+                    Get Directions
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     CONTACT FAQ SECTION
+========================================================= -->
+
+<section class="contact-faq-section">
+
+    <div class="contact-faq-container">
+
+        <!-- Section Heading -->
+        <div class="contact-faq-heading"
+             data-aos="fade-down"
+             data-aos-duration="900">
+
+            <h2>Frequently Asked Questions</h2>
+
+        </div>
+
+
+        <!-- FAQ LIST -->
+        <div class="contact-faq-list">
+
+            <!-- FAQ 01 -->
+            <div class="contact-faq-item"
+                 data-aos="fade-right"
+                 data-aos-duration="800"
+                 data-aos-delay="100">
+
+                <button class="contact-faq-question" type="button">
+
+                    <span>How can I apply for admission?</span>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </button>
+
+                <div class="contact-faq-answer">
+
+                    <p>
+                        You can apply for admission by completing our
+                        online application form or by visiting the
+                        admissions office. Our admissions team will
+                        guide you through the complete process.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FAQ 02 -->
+            <div class="contact-faq-item"
+                 data-aos="fade-left"
+                 data-aos-duration="800"
+                 data-aos-delay="200">
+
+                <button class="contact-faq-question" type="button">
+
+                    <span>Can I schedule a campus visit?</span>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </button>
+
+                <div class="contact-faq-answer">
+
+                    <p>
+                        Yes. You can schedule a campus visit by
+                        contacting our admissions team. We will arrange
+                        a convenient date and time for your visit.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FAQ 03 -->
+            <div class="contact-faq-item"
+                 data-aos="fade-right"
+                 data-aos-duration="800"
+                 data-aos-delay="300">
+
+                <button class="contact-faq-question" type="button">
+
+                    <span>What are the school timings?</span>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </button>
+
+                <div class="contact-faq-answer">
+
+                    <p>
+                        Our regular school hours are from 8:30 AM to
+                        3:30 PM, Monday through Friday. Timings may vary
+                        for special programs and activities.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FAQ 04 -->
+            <div class="contact-faq-item"
+                 data-aos="fade-left"
+                 data-aos-duration="800"
+                 data-aos-delay="400">
+
+                <button class="contact-faq-question" type="button" >
+
+                    <span>Does the school provide transportation?</span>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </button>
+
+                <div class="contact-faq-answer">
+
+                    <p>
+                        Yes. We provide safe and reliable transportation
+                        services covering selected routes around the
+                        school campus.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     GET IN TOUCH SECTION
+========================================================= -->
+
+<section class="get-touch-section">
+
+    <div class="get-touch-container">
+
+        <!-- Section Heading -->
+        <div class="get-touch-heading"
+             data-aos="fade-down"
+             data-aos-duration="900">
+
+            <h2>Get in Touch</h2>
+
+            <p>
+                We're here to help you navigate campus life.
+            </p>
+
+        </div>
+
+
+        <!-- Main Content -->
+        <div class="get-touch-grid">
+
+
+            <!-- =================================================
+                 CONTACT FORM
+            ================================================== -->
+
+            <div class="get-touch-form-card"
+                 data-aos="fade-right"
+                 data-aos-duration="1000"
+                 data-aos-delay="150">
+
+<form class="get-touch-form" id="getTouchForm">
+
+    <div class="get-touch-field">
+        <label for="get-touch-name">Name</label>
+
+        <input
+            type="text"
+            id="get-touch-name"
+            name="name"
+            placeholder="Jane Doe">
+    </div>
+
+
+    <div class="get-touch-field">
+        <label for="get-touch-email">Email Address</label>
+
+        <input
+            type="email"
+            id="get-touch-email"
+            name="email"
+            placeholder="jane@university.edu">
+    </div>
+
+
+    <!-- SUBJECT -->
+
+    <div class="get-touch-field">
+
+        <label>Subject</label>
+
+        <div
+            class="custom-dropdown"
+            id="get-touch-subject-dropdown">
+
+            <button
+                type="button"
+                class="custom-dropdown-toggle"
+                aria-expanded="false">
+
+                <span class="custom-dropdown-selected">
+                    Select Subject
+                </span>
+
+                <i class="fa-solid fa-chevron-down"></i>
+
+            </button>
+
+
+            <div class="custom-dropdown-menu">
+
+                <div
+                    class="custom-dropdown-option"
+                    data-value="general">
+                    General Inquiry
+                </div>
+
+                <div
+                    class="custom-dropdown-option"
+                    data-value="admission">
+                    Admission Enquiry
+                </div>
+
+                <div
+                    class="custom-dropdown-option"
+                    data-value="campus">
+                    Campus Visit
+                </div>
+
+                <div
+                    class="custom-dropdown-option"
+                    data-value="transportation">
+                    Transportation
+                </div>
+
+                <div
+                    class="custom-dropdown-option"
+                    data-value="other">
+                    Other
+                </div>
+
+            </div>
+
+
+            <input
+                type="hidden"
+                name="subject"
+                id="get-touch-subject"
+                value="">
+
+        </div>
+
+    </div>
+
+
+    <!-- MESSAGE -->
+
+    <div class="get-touch-field">
+
+        <label for="get-touch-message">
+            Message
+        </label>
+
+        <textarea
+            id="get-touch-message"
+            name="message"
+            placeholder="How can we assist you?"></textarea>
+
+    </div>
+
+
+    <button
+        type="submit"
+        class="get-touch-submit">
+
+        Send Message
+
+    </button>
+
+</form>
+
+            </div>
+
+
+            <!-- =================================================
+                 RIGHT SIDE
+            ================================================== -->
+
+            <div class="get-touch-right">
+
+
+                <!-- =============================================
+                     OFFICE CARD
+                ============================================== -->
+
+                <div class="get-touch-office-card"
+                     data-aos="fade-left"
+                     data-aos-duration="1000"
+                     data-aos-delay="250">
+
+                    <h3>
+                        <i class="fa-solid fa-building"></i>
+                        Our Office
+                    </h3>
+
+
+                    <!-- Address -->
+                    <div class="office-detail"
+                         data-aos="fade-left"
+                         data-aos-duration="700"
+                         data-aos-delay="350">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <div>
+                            <strong>
+                                Main Administration Building
+                            </strong>
+
+                            <span>
+                                Room 101, Ground Floor
+                            </span>
+
+                            <span>
+                                University Campus, Cityville
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Phone -->
+                    <div class="office-detail"
+                         data-aos="fade-left"
+                         data-aos-duration="700"
+                         data-aos-delay="450">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <div>
+                            <span>
+                                +1 (555) 123-4567
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Hours -->
+                    <div class="office-detail"
+                         data-aos="fade-left"
+                         data-aos-duration="700"
+                         data-aos-delay="550">
+
+                        <i class="fa-regular fa-clock"></i>
+
+                        <div>
+                            <span>
+                                Mon - Fri: 8:00 AM - 5:30 PM
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Buttons -->
+                    <div class="office-buttons"
+                         data-aos="zoom-in"
+                         data-aos-duration="700"
+                         data-aos-delay="650">
+
+                        <a href="404.html"
+                           class="office-directory-btn">
+
+                            <i class="fa-solid fa-map"></i>
+                            View in Directory
+
+                        </a>
+
+                        <a href="404.html"
+                           class="office-emergency-btn">
+
+                            <i class="fa-solid fa-phone"></i>
+                            Emergency Contacts
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =============================================
+                     CAMPUS MAP
+                ============================================== -->
+
+                <div class="get-touch-map"
+                     data-aos="zoom-in"
+                     data-aos-duration="1000"
+                     data-aos-delay="450">
+
+                    <img
+                        src="campus-map.webp"
+                        alt="Campus Map">
+
+                    <!-- Map Marker -->
+                    <div class="map-marker">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <span>
+                            Admin Bldg
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     PLANNING TO JOIN OUR SCHOOL SECTION
+========================================================= -->
+
+<section class="planning-join-section">
+
+    <div class="planning-join-container">
+
+        <!-- CONTENT -->
+        <div
+            class="planning-join-content"
+            data-aos="fade-up"
+            data-aos-duration="900"
+        >
+
+            <h2 data-aos="fade-up" data-aos-delay="100">
+                Planning to Join Our School?
+            </h2>
+
+            <p data-aos="fade-up" data-aos-delay="200">
+                Let our admissions team guide you through the application process and help
+                <br class="planning-desktop-break">
+                you take the next step toward your child's future.
+            </p>
+
+            <!-- BUTTONS -->
+            <div
+                class="planning-join-buttons"
+                data-aos="fade-up"
+                data-aos-delay="300"
+            >
+
+                <a href="apply.html" class="planning-btn planning-btn-primary">
+                    Apply Now
+                </a>
+
+                <a href="404.html" class="planning-btn planning-btn-secondary">
+                    Talk to Admissions
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     STAY CONNECTED SECTION
+========================================================= -->
+
+<section class="stay-connected-section">
+
+    <div class="stay-connected-container">
+
+        <!-- LEFT CONTENT -->
+        <div class="stay-connected-content"
+             data-aos="fade-right"
+             data-aos-duration="900">
+
+            <h3>Stay Connected</h3>
+
+            <p>
+                Join our newsletter for school updates
+            </p>
+
+        </div>
+
+
+        <!-- NEWSLETTER FORM -->
+        <div class="stay-connected-form"
+             data-aos="fade-up"
+             data-aos-duration="900"
+             data-aos-delay="150">
+
+            <input
+                type="email"
+                placeholder="Email address"
+                aria-label="Email address"
+            >
+
+            <button type="submit">
+                Subscribe
+            </button>
+
+        </div>
+
+
+        <!-- SOCIAL ICONS -->
+        <div class="stay-connected-social"
+             data-aos="fade-left"
+             data-aos-duration="900"
+             data-aos-delay="300">
+
+            <a href="404.html" aria-label="Share">
+                <i class="fas fa-share-alt"></i>
+            </a>
+
+            <a href="404.html" aria-label="Website">
+                <i class="fas fa-globe"></i>
+            </a>
+
+            <a href="404.html" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     FOOTER SECTION
+========================================================= -->
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <!-- =================================================
+             FOOTER MAIN CONTENT
+        ================================================== -->
+
+        <div class="footer-main">
+
+            <!-- =================================================
+                 BRAND / ABOUT
+            ================================================== -->
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    <img
+                        src="Stackly-logo.webp"
+                        alt="Stackly Education"
+                    >
+                </a>
+
+                <p class="footer-description">
+                    Empowering students to achieve academic excellence
+                    and personal growth through holistic and innovative
+                    learning environment.
+                </p>
+
+                <!-- SOCIAL ICONS -->
+
+                <div class="footer-social">
+
+                    <a href="404.html" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="404.html" aria-label="Twitter">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+
+                    <a href="404.html" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 QUICK LINKS
+            ================================================== -->
+
+            <div class="footer-column">
+
+                <h3 class="footer-title">
+                    QUICK LINKS
+                </h3>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="academics.html">Academics</a>
+                    </li>
+
+                    <li>
+                        <a href="admissions.html">Admissions</a>
+                    </li>
+
+                    <li>
+                        <a href="facilities.html">Facilities</a>
+                    </li>
+
+                    <li>
+                        <a href="events.html">Events</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- =================================================
+                 PROGRAMS
+            ================================================== -->
+
+            <div class="footer-column">
+
+                <h3 class="footer-title">
+                    PROGRAMS
+                </h3>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="404.html">
+                            Pre-Primary
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="404.html">
+                            Primary School
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="404.html">
+                            Middle School
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="404.html">
+                            High School
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- =================================================
+                 NEWSLETTER / CONTACT
+            ================================================== -->
+
+            <div class="footer-newsletter">
+
+                <h3 class="footer-title">
+                    NEWSLETTER
+                </h3>
+
+                <form
+                    class="newsletter-form"
+                    action="#"
+                    method="post"
+                >
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Your email address"
+                        aria-label="Your email address"
+                        required
+                    >
+
+                    <button type="submit">
+                        Subscribe
+                    </button>
+
+                </form>
+
+
+                <!-- CONTACT DETAILS -->
+
+                <div class="footer-contact">
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon">
+                            <i class="fas fa-location-dot"></i>
+                        </span>
+
+                        <p>
+                            123 Education Lane,<br>
+                            Knowledge City
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </span>
+
+                        <a href="tel:+15551234567">
+                            +1 (555) 123-4567
+                        </a>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </span>
+
+                        <a href="mailto:info@stacklyschool.edu">
+                            info@stacklyschool.edu
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             FOOTER BOTTOM
+        ================================================== -->
+
+        <div class="footer-bottom">
+
+            <p class="copyright">
+                © 2024 Stackly School Education.
+                All rights reserved.
+            </p>
+
+            <div class="footer-legal">
+
+                <a href="404.html">
+                    Privacy Policy
+                </a>
+
+                <a href="404.html">
+                    Terms of Service
+                </a>
+
+                <a href="404.html">
+                    Sitemap
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- =========================================================
+     AOS JAVASCRIPT
+========================================================= -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================= -->
+
+    <script src="index.js"></script>
+
+
+</body>
+</html>

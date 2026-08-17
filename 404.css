@@ -1,0 +1,1016 @@
+/* =========================================================
+   404 PAGE SECTION
+========================================================= */
+
+.error-page-section {
+    width: 100%;
+    min-height: 70vh;
+    padding: 110px 6%;
+    background: #ffffff;
+
+    display: flex;
+    align-items: center;
+}
+
+.error-page-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+
+/* =========================================================
+   LEFT CONTENT
+========================================================= */
+
+.error-content {
+    text-align: left;
+}
+
+.error-number {
+    margin: 0;
+
+    font-size: 192px;
+    line-height: 0.9;
+
+    font-weight: 700;
+    letter-spacing: -5px;
+
+    color: #d1d6df;
+}
+
+.error-content h1 {
+    margin: -3px 0 14px;
+    width: 550px;
+
+    font-size: 48px;
+    line-height: 56px;
+    letter-spacing: -0.96px;
+
+    font-weight: 700;
+    color: #071d41;
+}
+
+.error-content p {
+    max-width: 501px;
+
+    margin: 0 0 22px;
+
+    font-size: 18px;
+    line-height: 28px;
+
+    color: #606775;
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.error-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.error-btn {
+    min-width: 108.54px;
+    height: 43.7px;
+
+    padding: 0 14px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    line-height: 28px;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.error-btn i {
+    font-size: 12px;
+}
+
+
+/* Primary Button */
+
+.error-btn-primary {
+    color: #ffffff;
+    background: #062b56;
+    border: 1px solid #062b56;
+}
+
+.error-btn-primary:hover {
+    background: #f5a900;
+    border-color: #f5a900;
+
+    transform: translateY(-3px);
+}
+
+
+/* Secondary Button */
+
+.error-btn-secondary {
+    color: #062b56;
+    background: #ffffff;
+    border: 1px solid #d5dbe3;
+}
+
+.error-btn-secondary:hover {
+    color: #ffffff;
+    background: #062b56;
+    border-color: #062b56;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   RIGHT IMAGE
+========================================================= */
+
+.error-image {
+    width: 100%;
+    max-width: 560px;
+
+    margin-left: auto;
+
+    background:transparent;
+
+}
+
+.error-image img {
+    width: 100%;
+    height: auto;
+    box-shadow: none;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+
+/* =========================================================
+   COMPLETE MOBILE VIEW — 404 PAGE
+   Place this at the VERY END of your CSS
+========================================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* MAIN SECTION */
+
+    .error-page-section {
+        width: 100% !important;
+        min-height: auto !important;
+        height: auto !important;
+
+        padding: 55px 15px 50px !important;
+
+        display: block !important;
+        overflow: visible !important;
+        box-sizing: border-box !important;
+    }
+
+
+    /* MAIN CONTAINER */
+
+    .error-page-container {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        margin: 0 auto !important;
+        padding: 0 !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+
+        gap: 35px !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    /* =====================================================
+       CONTENT
+    ===================================================== */
+
+    .error-content {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        text-align: center !important;
+
+        position: relative !important;
+        z-index: 2 !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    /* 404 NUMBER */
+
+    .error-number {
+        width: 100% !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        font-size: 90px !important;
+        line-height: 0.9 !important;
+
+        letter-spacing: -3px !important;
+
+        text-align: center !important;
+
+        display: block !important;
+
+        position: relative !important;
+        z-index: 1 !important;
+    }
+
+
+    /* HEADING */
+
+    .error-content h1 {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        margin: 10px 0 14px !important;
+        padding: 0 !important;
+
+        font-size: 25px !important;
+        line-height: 34px !important;
+
+        letter-spacing: -0.4px !important;
+
+        text-align: center !important;
+
+        position: relative !important;
+        z-index: 2 !important;
+    }
+
+
+    /* DESCRIPTION */
+
+    .error-content p {
+        width: 100% !important;
+        max-width: 350px !important;
+
+        margin: 0 auto !important;
+        padding: 0 !important;
+
+        font-size: 13px !important;
+        line-height: 21px !important;
+
+        text-align: center !important;
+
+        position: relative !important;
+        z-index: 2 !important;
+    }
+
+
+    /* =====================================================
+       BUTTONS
+    ===================================================== */
+
+    .error-buttons {
+        width: 100% !important;
+
+        margin: 28px 0 0 !important;
+        padding: 0 !important;
+
+        display: flex !important;
+
+        flex-direction: row !important;
+        justify-content: center !important;
+        align-items: center !important;
+
+        flex-wrap: wrap !important;
+
+        gap: 10px !important;
+
+        position: relative !important;
+        z-index: 5 !important;
+    }
+
+
+    .error-btn {
+        min-width: 120px !important;
+        width: auto !important;
+
+        height: 40px !important;
+
+        padding: 0 13px !important;
+        margin: 0 !important;
+
+        display: inline-flex !important;
+
+        align-items: center !important;
+        justify-content: center !important;
+
+        gap: 6px !important;
+
+        border-radius: 7px !important;
+
+        font-size: 11px !important;
+        line-height: 20px !important;
+
+        white-space: nowrap !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    .error-btn i {
+        font-size: 9px !important;
+    }
+
+
+    /* =====================================================
+       IMAGE
+    ===================================================== */
+
+    .error-image {
+        width: 100% !important;
+        max-width: 350px !important;
+
+        height: auto !important;
+
+        margin: 0 auto !important;
+        padding: 0 !important;
+
+        display: block !important;
+
+        position: relative !important;
+        z-index: 1 !important;
+
+        box-sizing: border-box !important;
+    }
+
+
+    .error-image img {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        height: auto !important;
+
+        margin: 0 auto !important;
+        padding: 0 !important;
+
+        display: block !important;
+
+        object-fit: contain !important;
+
+        position: relative !important;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE — 480px
+========================================================= */
+
+@media screen and (max-width: 480px) {
+
+    .error-page-section {
+        padding: 50px 12px 45px !important;
+    }
+
+
+    .error-page-container {
+        gap: 30px !important;
+    }
+
+
+    .error-number {
+        font-size: 75px !important;
+        line-height: 0.9 !important;
+        letter-spacing: -2px !important;
+    }
+
+
+    .error-content h1 {
+        margin: 8px 0 12px !important;
+
+        font-size: 22px !important;
+        line-height: 29px !important;
+
+        letter-spacing: 0 !important;
+    }
+
+
+    .error-content p {
+        max-width: 320px !important;
+
+        font-size: 12px !important;
+        line-height: 20px !important;
+    }
+
+
+    .error-buttons {
+        margin-top: 23px !important;
+
+        gap: 8px !important;
+    }
+
+
+    .error-btn {
+        min-width: 110px !important;
+
+        height: 38px !important;
+
+        padding: 0 10px !important;
+
+        font-size: 10px !important;
+
+        gap: 5px !important;
+    }
+
+
+    .error-btn i {
+        font-size: 8px !important;
+    }
+
+
+    .error-image {
+        max-width: 320px !important;
+    }
+}
+
+
+/* =========================================================
+   EXTRA SMALL MOBILE — 360px
+========================================================= */
+
+@media screen and (max-width: 360px) {
+
+    .error-page-section {
+        padding: 100px 10px 40px !important;
+    }
+
+
+    .error-page-container {
+        gap: 25px !important;
+    }
+
+
+    .error-number {
+        font-size: 65px !important;
+    }
+
+
+    .error-content h1 {
+        font-size: 20px !important;
+        line-height: 27px !important;
+
+        margin: 7px 0 10px !important;
+    }
+
+
+    .error-content p {
+        max-width: 290px !important;
+
+        font-size: 11px !important;
+        line-height: 19px !important;
+    }
+
+
+    .error-buttons {
+        gap: 6px !important;
+        margin-top: 20px !important;
+    }
+
+
+    .error-btn {
+        min-width: 102px !important;
+
+        height: 35px !important;
+
+        padding: 0 8px !important;
+
+        font-size: 9px !important;
+    }
+
+
+    .error-image {
+        max-width: 290px !important;
+    }
+}
+
+/* =========================================================
+   EXPLORE OUR SCHOOL SECTION
+========================================================= */
+
+.explore-school-section {
+    width: 100%;
+    padding: 10px 20px 55px;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+}
+
+.explore-school-container {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   TOP LINE
+========================================================= */
+
+.explore-line {
+    width: 100%;
+    height: 2px;
+
+    margin: 0 0 17px;
+
+    background: #e5e5e5;
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.explore-school-container h2 {
+    margin: 0 0 30px;
+
+    text-align: center;
+
+    color: #071d41;
+
+    font-size: 24px;
+    line-height: 32px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.explore-school-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 15px;
+
+    align-items: stretch;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.explore-card {
+    width: 100%;
+    height: 134px;
+    min-height: 134px;
+
+    padding: 15px 10px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background: #ffffff;
+
+    border: 1px solid #d9dde5;
+    border-radius: 12px;
+
+    text-decoration: none;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.explore-icon {
+    width: 48px;
+    height: 48px;
+
+    margin-bottom: 10px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #dce7ff;
+    color: #071d41;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.explore-icon i {
+    font-size: 20px;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.explore-title {
+    display: block;
+
+    width: 100%;
+
+    color: #111827;
+
+    font-size: 14px;
+    line-height: 20px;
+
+    font-weight: 600;
+
+    text-align: center;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.explore-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #b9c8e8;
+
+    box-shadow: 0 8px 20px rgba(7, 29, 65, 0.08);
+}
+
+.explore-card:hover .explore-icon {
+    transform: scale(1.1);
+
+    background: #071d41;
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   LARGE TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .explore-school-container {
+        max-width: 900px;
+    }
+
+    .explore-school-grid {
+        gap: 12px;
+    }
+
+    .explore-card {
+        height: 125px;
+        min-height: 125px;
+    }
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 992px) {
+
+    .explore-school-section {
+        padding: 25px 20px 50px;
+    }
+
+    .explore-school-container {
+        max-width: 750px;
+    }
+
+    .explore-school-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        gap: 10px;
+    }
+
+    .explore-school-container h2 {
+        font-size: 21px;
+        line-height: 29px;
+    }
+
+    .explore-card {
+        width: 100%;
+        height: 120px;
+        min-height: 120px;
+
+        padding: 12px 8px;
+    }
+
+    .explore-icon {
+        width: 42px;
+        height: 42px;
+
+        margin-bottom: 8px;
+    }
+
+    .explore-icon i {
+        font-size: 17px;
+    }
+
+    .explore-title {
+        font-size: 12px;
+        line-height: 17px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE — 768px
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .explore-school-section {
+        width: 100%;
+
+        padding: 30px 15px 45px;
+    }
+
+    .explore-school-container {
+        width: 100%;
+        max-width: 520px;
+
+        margin: 0 auto;
+    }
+
+    .explore-line {
+        width: 100%;
+        height: 1px;
+
+        margin-bottom: 15px;
+    }
+
+    .explore-school-container h2 {
+        margin-bottom: 16px;
+
+        font-size: 18px;
+        line-height: 26px;
+    }
+
+
+    /* 2 EQUAL COLUMNS */
+
+    .explore-school-grid {
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 10px;
+
+        align-items: stretch;
+    }
+
+
+    /* EQUAL WIDTH + EQUAL HEIGHT */
+
+    .explore-card {
+        width: 100%;
+        height: 105px;
+        min-height: 105px;
+
+        padding: 12px 8px;
+    }
+
+    .explore-icon {
+        width: 34px;
+        height: 34px;
+
+        margin-bottom: 8px;
+    }
+
+    .explore-icon i {
+        font-size: 13px;
+    }
+
+    .explore-title {
+        font-size: 9px;
+        line-height: 13px;
+
+        white-space: normal;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE — 480px
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .explore-school-section {
+        padding: 25px 12px 40px;
+    }
+
+    .explore-school-container {
+        width: 100%;
+        max-width: 360px;
+    }
+
+    .explore-line {
+        margin-bottom: 14px;
+    }
+
+    .explore-school-container h2 {
+        margin-bottom: 14px;
+
+        font-size: 16px;
+        line-height: 23px;
+    }
+
+
+    /* 2 EQUAL COLUMNS */
+
+    .explore-school-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 9px;
+    }
+
+
+    /* SAME WIDTH + SAME HEIGHT */
+
+    .explore-card {
+        width: 100%;
+        height: 90px;
+        min-height: 90px;
+
+        padding: 10px 6px;
+
+        border-radius: 8px;
+    }
+
+    .explore-icon {
+        width: 30px;
+        height: 30px;
+
+        margin-bottom: 7px;
+    }
+
+    .explore-icon i {
+        font-size: 11px;
+    }
+
+    .explore-title {
+        font-size: 8px;
+        line-height: 11px;
+
+        white-space: normal;
+    }
+}
+
+
+/* =========================================================
+   EXTRA SMALL MOBILE — 360px
+========================================================= */
+
+@media (max-width: 360px) {
+
+    .explore-school-section {
+        padding: 22px 10px 35px;
+    }
+
+    .explore-school-container {
+        max-width: 100%;
+    }
+
+    .explore-school-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 8px;
+    }
+
+
+    /* SAME WIDTH + SAME HEIGHT */
+
+    .explore-card {
+        width: 100%;
+        height: 82px;
+        min-height: 82px;
+
+        padding: 8px 5px;
+
+        border-radius: 7px;
+    }
+
+    .explore-icon {
+        width: 27px;
+        height: 27px;
+
+        margin-bottom: 6px;
+    }
+
+    .explore-icon i {
+        font-size: 10px;
+    }
+
+    .explore-title {
+        font-size: 7px;
+        line-height: 10px;
+
+        white-space: normal;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE — 320px
+========================================================= */
+
+@media (max-width: 320px) {
+
+    .explore-school-section {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .explore-school-grid {
+        gap: 7px;
+    }
+
+    .explore-card {
+        height: 78px;
+        min-height: 78px;
+    }
+
+    .explore-icon {
+        width: 25px;
+        height: 25px;
+
+        margin-bottom: 5px;
+    }
+
+    .explore-icon i {
+        font-size: 9px;
+    }
+
+    .explore-title {
+        font-size: 7px;
+        line-height: 9px;
+    }
+}
